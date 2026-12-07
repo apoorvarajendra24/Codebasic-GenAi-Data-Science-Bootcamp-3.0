@@ -1,0 +1,10 @@
+pandas
+ipykernel
+matplotlib
+openpyxl
+seaborn
+numpy
+scipy
+mysql-connector-python
+python-dotenv
+statsmodels

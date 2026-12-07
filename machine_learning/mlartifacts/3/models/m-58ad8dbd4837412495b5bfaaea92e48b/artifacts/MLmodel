@@ -1,0 +1,22 @@
+artifact_path: mlflow-artifacts:/3/models/m-58ad8dbd4837412495b5bfaaea92e48b/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.14.4
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.4.1
+mlflow_version: 3.18.0
+model_id: m-58ad8dbd4837412495b5bfaaea92e48b
+model_size_bytes: 104641
+model_uuid: m-58ad8dbd4837412495b5bfaaea92e48b
+prompts: null
+run_id: e3fea2cbb56a45358a1cb6e7a7e2b42c
+utc_time_created: '2026-12-04 13:26:29.946471'

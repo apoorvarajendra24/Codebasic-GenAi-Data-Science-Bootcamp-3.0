@@ -1,0 +1,59 @@
+# ---------------------------------------------------------
+# Logs and user data (never commit what your users typed in)
+# ---------------------------------------------------------
+logs/
+*.log
+
+# ---------------------------------------------------------
+# Python
+# ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# ---------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------
+# Secrets and local config
+# ---------------------------------------------------------
+.env
+.streamlit/secrets.toml
+
+# ---------------------------------------------------------
+# Data
+# Raw, interim and processed files are usually big or private.
+# Remove a line if you want that folder tracked.
+# ---------------------------------------------------------
+data/raw/
+data/interim/
+data/processed/
+
+# ---------------------------------------------------------
+# Model artifacts
+# Do NOT ignore artifacts/: the deployed app loads
+# artifacts/model_data.joblib. If any file is over 100 MB,
+# use Git LFS.
+# ---------------------------------------------------------
+
+# ---------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

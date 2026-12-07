@@ -47,3 +47,4 @@ dist/
 # ----------------------
 *.bak
 *.swp
+Sql/adv_analysis/1-atliq-db-no-fkeys-no-dim-table.sql

@@ -1,0 +1,15 @@
+scikit-learn
+pandas
+numpy
+ipykernel
+openpyxl
+matplotlib
+seaborn
+imblearn
+xgboost
+statsmodels
+joblib
+streamlit
+pyarrow
+optuna
+mlflow
